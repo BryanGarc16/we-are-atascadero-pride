@@ -1,20 +1,20 @@
 import mongoose from "mongoose";
 
-// const url = process.env.MONGO_URI!;
-let connection: typeof mongoose;
+let connection: Promise<typeof mongoose> | undefined;
 
 /**
- * Makes a connection to a MongoDB database. If a connection already exists, does nothing
- * Call this function before all api routes
- * @returns {Promise<typeof mongoose>}
+ * Connects to MongoDB for server code that needs database access.
  */
-const connectDB = async () => {
-  if (!connection) {
-    // uncomment this line once you have the MONGO_URI set up
-    // connection = await mongoose.connect(url);
-    connection = mongoose; // remove this placeholder when enabling the connection
-    return connection;
+export default async function connectDB() {
+  const uri = process.env.MONGO_URI;
+  if (!uri) {
+    throw new Error("Set MONGO_URI in .env.local to connect to MongoDB.");
   }
-};
 
-export default connectDB;
+  connection ??= mongoose.connect(uri).catch((error) => {
+    connection = undefined;
+    throw error;
+  });
+
+  return connection;
+}

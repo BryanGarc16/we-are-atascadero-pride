@@ -1,32 +1,28 @@
-# name of non-profit
+# We Are Atascadero Pride
 
-{One sentence description of the project}
+A Cal Poly Hack4Impact project to refresh the We Are Atascadero Pride website and make it easier to find events and volunteer opportunities.
 
 ## Table of Contents
 
 - [Overview](#overview)
-  - [Purpose](#purpose)
   - [Team](#team)
 - [Getting Started And Contributing](#getting-started-and-contributing)
 
 ## Overview
 
-### Purpose
-
-{Short paragraph description of the non-profit mission and the purpose of this project. Who will this project help, why is it necessary. Impact of the project.}
+We Are Atascadero Pride supports LGBTQ+ visibility, inclusion, and belonging in Atascadero, North County, and the inland valleys. The site will help residents find community events and learn how to get involved.
 
 ### Team
 
-The {non-profit name} team consists of {#} Cal Poly students. Over the course of about 9 months, we worked as a team to deploy this web application. The team members are listed below:
+The We Are Atascadero Pride team consists of Cal Poly students. Over the course of about nine months, we’ll work together to build and deploy this web application.
 
-- [First Last](https://www.linkedin.com/) - Project Manager
-- [First Last](https://www.linkedin.com/) - Designer
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Software Developer
+- [Ivan Torriani](https://www.linkedin.com/in/ivan-torriani-3b875a331) - Project Manager
+- [Mohini Chahal](https://www.linkedin.com/in/mohini-chahal-a58176307) - Project Manager
+- [Ishika Jain](https://www.linkedin.com/in/ishika-jain-973686215) - Design Lead
+- Diego Laredo - Designer
+- [Dinglin Liu](https://www.linkedin.com/in/dinglin-liu) - Designer
+- [Jaydon Chen](https://www.linkedin.com/in/jaydon-chen) - Tech Lead
 
 ## Getting Started And Contributing
 
-Visit [getting-started.md](docs/getting-started.md) on info for how to set up this repo.
-
-Visit [contributing.md](docs/contributing.md) on info for how to contribute to this repo.
+Use the [setup guide](docs/getting-started.md) to run the app locally and the [contributing guide](docs/contributing.md) to open your first pull request.

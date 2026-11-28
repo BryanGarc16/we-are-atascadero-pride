@@ -1,5 +1,5 @@
 {
-  "name": "nextjs-app-template-26",
+  "name": "we-are-atascadero-pride",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,25 +9,24 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "format": "prettier --write .",
-    "test": "echo 'Install vitest (or another unit test suite) to use this command.'",
     "prepare": "husky"
   },
   "engines": {
-    "node": "24.x"
+    "node": "^22.22.1 || 24.x"
   },
   "dependencies": {
     "mongoose": "^9.11.4",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24.19.2",
+    "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "eslint-config-prettier": "^10.1.8",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",

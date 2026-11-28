@@ -11,9 +11,9 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for all Developers
 
-1. Clone this repository `git clone <repo-url>`
-2. Run `npm i` at the root of the repository
-3. Create a .env file and retrieve secrets from your tech lead
+1. Clone the project repository with `git clone <repo-url>` and open the checkout.
+2. **Node.js 24** is the default. If you use nvm, run `nvm install` and `nvm use` from the repository root to pick up the version in `.nvmrc`. The project also supports Node.js 22 from 22.22.1 onward. Run `nvm install 22` to use the latest Node 22 patch.
+3. Run `npm ci` to install the locked dependencies, then `npm run dev` to start the app at [localhost:3000](http://localhost:3000).
 4. Install IDE Extensions
    - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
    - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
@@ -26,9 +26,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for Tech Leads
 
-1. Set up a MongoDB cluster and create a .env with the URI
-2. Edit the "One time setup" section above as needed, then execute those steps
-3. Turn on branch protections for main and develop branches
+1. Once the team repository is connected, protect `main` and any shared integration branch the team uses.
    1. Visit your repo on [github.com](https://github.com)
    2. Click the Settings button on the top bar
    3. Click the Rulesets tab on the left sidebar
@@ -37,16 +35,18 @@ Welcome to the getting started page! Here is all you need to know to get this re
    6. Click "Require a pull request before merging" with the following settings
    7. Save Changes  
       <img src="./images/require-code-review.png" alt="Require Code Review" width="500"/>
-4. See [template-features.md](./template-features.md) for features included in this template repository.
+2. When a feature needs MongoDB, configure a development database and provide its URI to the team. Developers can copy `.env.example` to `.env.local` and set `MONGO_URI` there. The starter runs without database credentials.
+3. See [template-features.md](./template-features.md) for the starter features and example code.
 
 ## Helpful commands
 
 - `npm run dev`: Start your local development environment at [http://localhost:3000](http://localhost:3000)
-- `npm run lint`: make sure Prettier and ESLint pass
-- `npm run lint:fix`: make sure Prettier and ESLint pass and try to automatically fix all issues (some ESLint issues must be resolved manually)
+- `npm run lint`: check the project with ESLint.
+- `npm run lint:fix`: fix ESLint issues that can be corrected automatically.
+- `npm run build`: compile the app and check TypeScript as part of a production build.
 - `git stash`: Temporarily remove all local changes to a branch and save them. Good when you need to hop to another branch without committing your current code.
 - `git stash apply`: Reapply most recent git stash.
-- `git merge orgin/master`: Pull all changes from the main branch to yours, good for resolving merge conflicts.
+- `git merge origin/main`: Merge the remote main branch into your current branch after fetching.
 
 ## Project Structure
 
