@@ -27,9 +27,9 @@ Use the command line, VS Code, or GitHub Desktop. Start from your feature branch
 2. Fill out the PR template.
 3. (If applicable, provide a screenshot of your work in the comment area)
 4. Link your PR to the corresponding **Issue**
-5. Request a review from Jaydon or a repository admin. If Jaydon opened the PR, request another admin.
-6. Merge after you receive one approval and both GitHub Actions checks pass (`build (22.x)` and `build (24.x)`). New commits that change the PR dismiss the previous approval.
+5. Request a review if you'd like feedback before the PR is merged.
+6. A project tech lead can merge the PR once both GitHub Actions checks pass (`build (22.x)` and `build (24.x)`).
 
 ## Releasing to Main
 
-When the changes on `dev` are ready to release, open a pull request from `dev` into `main`. The same approval and CI checks apply.
+When the changes on `dev` are ready to release, open a pull request from `dev` into `main`. A project tech lead can merge it once both checks pass.

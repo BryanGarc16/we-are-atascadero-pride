@@ -26,7 +26,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for Tech Leads
 
-1. The [branch ruleset](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345) requires an approved pull request and both Node CI checks for changes to `main` and `dev`. See the [contributor guide](./contributing.md) for the team's PR workflow.
+1. Changes to `dev` and `main` require a pull request and [both Node CI checks](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345). [Project tech leads](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28709105) can merge after both checks pass. See the [contributor guide](./contributing.md) for the team's PR workflow.
 2. When a feature needs MongoDB, configure a development database and provide its URI to the team. Developers can copy `.env.example` to `.env.local` and set `MONGO_URI` there. The starter runs without database credentials.
 3. See [template-features.md](./template-features.md) for the starter features and example code.
 
