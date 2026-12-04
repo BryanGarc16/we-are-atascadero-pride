@@ -26,7 +26,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for Tech Leads
 
-1. The [branch ruleset](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345) requires an approved pull request and both Node CI checks for changes to `main` and `develop`. See the [contributor guide](./contributing.md) for the team's PR workflow.
+1. The [branch ruleset](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345) requires an approved pull request and both Node CI checks for changes to `main` and `dev`. See the [contributor guide](./contributing.md) for the team's PR workflow.
 2. When a feature needs MongoDB, configure a development database and provide its URI to the team. Developers can copy `.env.example` to `.env.local` and set `MONGO_URI` there. The starter runs without database credentials.
 3. See [template-features.md](./template-features.md) for the starter features and example code.
 
@@ -38,7 +38,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 - `npm run build`: compile the app and check TypeScript as part of a production build.
 - `git stash`: Temporarily remove all local changes to a branch and save them. Good when you need to hop to another branch without committing your current code.
 - `git stash apply`: Reapply most recent git stash.
-- `git merge origin/develop`: Bring the latest changes from `develop` into your feature branch after fetching.
+- `git merge origin/dev`: Bring the latest changes from `dev` into your feature branch after fetching. Sync your fork first if `origin` points to your fork.
 
 ## Project Structure
 

@@ -4,10 +4,11 @@ Here are all of the steps you should follow whenever contributing to this repo!
 
 ## Making Changes
 
-1. Before you start making changes, run `git switch develop` and `git pull --ff-only`. Use Node.js 24 or Node.js 22.22.1 or later in the 22.x series. Run `npm ci` after cloning or when the lockfile changes.
-2. Create a feature branch from `develop` with `git switch -c <name-of-branch>`.
-3. Make changes to the code
-4. `npm run lint` to ensure code standards. (running `npm run lint:fix` will fix most of the styling errors)
+1. If you lack Write access to the project repository, fork it with **Copy the main branch only** unchecked and clone your fork. Sync your fork's `dev` branch with the project before starting each feature.
+2. Run `git switch dev` and `git pull --ff-only`. Use Node.js 24 or Node.js 22.22.1 or later in the 22.x series. Run `npm ci` after cloning or when the lockfile changes.
+3. Create a feature branch from `dev` with `git switch -c <name-of-branch>`.
+4. Make changes to the code
+5. `npm run lint` to ensure code standards. (running `npm run lint:fix` will fix most of the styling errors)
 
 ## Committing Changes
 
@@ -22,7 +23,7 @@ Use the command line, VS Code, or GitHub Desktop. Start from your feature branch
 
 ## Making Pull Requests
 
-1. Open a pull request from your feature branch into `develop`.
+1. Open a pull request from your feature branch into `dev` in the project repository. If you worked from a fork, select your fork and feature branch as the source.
 2. Fill out the PR template.
 3. (If applicable, provide a screenshot of your work in the comment area)
 4. Link your PR to the corresponding **Issue**
@@ -31,4 +32,4 @@ Use the command line, VS Code, or GitHub Desktop. Start from your feature branch
 
 ## Releasing to Main
 
-When the changes on `develop` are ready to release, open a pull request from `develop` into `main`. The same approval and CI checks apply.
+When the changes on `dev` are ready to release, open a pull request from `dev` into `main`. The same approval and CI checks apply.
