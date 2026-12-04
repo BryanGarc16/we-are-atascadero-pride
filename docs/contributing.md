@@ -4,7 +4,7 @@ Here are all of the steps you should follow whenever contributing to this repo!
 
 ## Making Changes
 
-1. If you lack Write access to the project repository, fork it with **Copy the main branch only** unchecked and clone your fork. Sync your fork's `dev` branch with the project before starting each feature.
+1. If you lack Write access to the project repository, fork it and clone your fork. The fork includes `dev` by default. Sync your fork's `dev` branch with the project before starting each feature.
 2. Run `git switch dev` and `git pull --ff-only`. Use Node.js 24 or Node.js 22.22.1 or later in the 22.x series. Run `npm ci` after cloning or when the lockfile changes.
 3. Create a feature branch from `dev` with `git switch -c <name-of-branch>`.
 4. Make changes to the code
